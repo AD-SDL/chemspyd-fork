@@ -145,8 +145,8 @@ class Controller:
         self.executor.execute(
             "transfer_liquid",
             **{
-                "Source Zone": {"value": str(_source), "unit": None},
-                "Destination Zone": {"value": str(_destination), "unit": None},
+                "Source Zone": {"value": source, "unit": None},
+                "Destination Zone": {"value": destination, "unit": None},
                 "Volume": {"value": volume, "unit": "mL"},
                 "Needle No.": {"value": needle, "unit": None},
                 "Flow Rate (Source)": {"value": src_flow, "unit": "mL/min"},
@@ -275,8 +275,8 @@ class Controller:
         self.executor.execute(
             "transfer_solid",
             **{
-                "Source Zone": {"value": str(_source), "unit": None},
-                "Destination Zone": {"value": str(_destination), "unit": None},
+                "Source Zone": {"value": source, "unit": None},
+                "Destination Zone": {"value": destination, "unit": None},
                 "Mass": {"value": weight, "unit": "mg"},
                 "Dispensing Height": {"value": height, "unit": "mm"},
                 "Chunk Size": {"value": chunk, "unit": "mg"},
@@ -398,7 +398,7 @@ class Controller:
         self.executor.execute(
             "set_drawer",
             **{
-                "Zone": {"value": str(_zone), "unit": None},
+                "Zone": {"value": zone, "unit": None},
                 "Target State": {"value": state, "unit": None},
                 "Environment": {"value": environment, "unit": None},
             },
@@ -438,7 +438,7 @@ class Controller:
         self.executor.execute(
             "set_reflux",
             **{
-                "Zone": {"value": _reflux_zone.get_element_string(), "unit": None},
+                "Zone": {"value": reflux_zone, "unit": None},
                 "Target State": {"value": state, "unit": None},
                 "Chiller Temperature": {"value": temperature, "unit": "°C"},
             },
@@ -485,7 +485,7 @@ class Controller:
         self.executor.execute(
             "set_temperature",
             **{
-                "Zone": {"value": _temp_zone.get_element_string(), "unit": None},
+                "Zone": {"value": temp_zone, "unit": None},
                 "Target State": {"value": state, "unit": None},
                 "Temperature": {"value": temperature, "unit": "°C"},
                 "Ramp Speed": {"value": ramp, "unit": "°C/min"},
@@ -528,7 +528,7 @@ class Controller:
         self.executor.execute(
             "set_stir",
             **{
-                "Zone": {"value": _stir_zone.get_element_string(), "unit": None},
+                "Zone": {"value": stir_zone, "unit": None},
                 "Target State": {"value": state, "unit": None},
                 "Stir Rate": {"value": rpm, "unit": "rpm"},
             },
@@ -568,7 +568,7 @@ class Controller:
         self.executor.execute(
             "set_vacuum",
             **{
-                "Zone": {"value": _vac_zone.get_element_string(), "unit": None},
+                "Zone": {"value": vac_zone, "unit": None},
                 "Target State": {"value": state, "unit": None},
                 "Pressure": {"value": vacuum, "unit": "mbar"},
             },
@@ -632,8 +632,8 @@ class Controller:
         self.executor.execute(
             "vial_transport",
             **{
-                "Source Zone": {"value": str(_source), "unit": None},
-                "Destination Zone": {"value": str(_destination), "unit": None},
+                "Source Zone": {"value": source, "unit": None},
+                "Destination Zone": {"value": destination, "unit": None},
                 "Gripping Force": {"value": gripping_force, "unit": "N"},
                 "Gripping Depth": {"value": gripping_depth, "unit": "mm"},
                 "Push Vial In": {"value": int(push_in), "unit": None},
