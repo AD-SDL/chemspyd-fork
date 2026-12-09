@@ -1,0 +1,22 @@
+{
+  "Sodium Citrate": {
+    "concentration": 1.0E-2,
+    "quantity_range": [0.0, 1.5E-5]
+  },
+  "Silver Nitrate": {
+    "concentration": 5.0E-4,
+    "quantity_range": [0.0, 1.0E-6]
+  },
+  "Hydrogen Peroxide": {
+    "concentration": 2.0E-1,
+    "quantity_range": [0.0, 2.0E-4]
+  },
+  "Potassium Bromide": {
+    "concentration": 2.5E-5,
+    "quantity_range": [0.0, 2.5E-8]
+  },
+  "Sodium Borohydride": {
+    "concentration": 1.0E-2,
+    "quantity_range": [0.0, 1.0E-5]
+  }
+}

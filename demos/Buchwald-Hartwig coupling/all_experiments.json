@@ -1,0 +1,1442 @@
+[
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd(OAc)2": {
+      "quantity": 8.98,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "Pd2dba3": {
+      "quantity": 18.315,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "tBuXPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "P(o-tol)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "JohnPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "P(t-Bu)3": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "XPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "RuPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "BrettPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "MTBD": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  },
+  {
+    "PdCl2": {
+      "quantity": 7.093,
+      "solid": true
+    },
+    "SPhos": {
+      "quantity": 2.4,
+      "solid": false
+    },
+    "3-bromopyridine": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "4-toluidine": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "BTMG": {
+      "quantity": 0.8,
+      "solid": false
+    },
+    "Trimethoxybenzene": {
+      "quantity": 0.4,
+      "solid": false
+    },
+    "DMSO": {
+      "quantity": -0.0,
+      "solid": false
+    }
+  }
+]
