@@ -159,9 +159,9 @@ class Controller:
                 "Rinse Station No.": {"value": _rinse_stn, "unit": None},
                 "Airgap Volume": {"value": airgap, "unit": "mL"},
                 "Post-Airgap Volume": {"value": post_airgap, "unit": "mL"},
-                "Airgap Destination": {"value": _airgap_dst, "unit": None},
+                "Airgap Destination": {"value": airgap_dst, "unit": None},
                 "Extra Volume": {"value": extra_volume, "unit": "mL"},
-                "Extra Volume Destination": {"value": _extra_dst, "unit": None},
+                "Extra Volume Destination": {"value": extra_dst, "unit": None},
                 "Equilib. Time (Source)": {"value": equib_src, "unit": "s"},
                 "Equilib. Time (Destination)": {"value": equib_dst, "unit": "s"},
                 "Multi. Aspiration Allowed": {
@@ -672,7 +672,7 @@ class Controller:
         _zone = WellGroup(zone, well_configuration=self.wells, logger=self.logger)
 
         self.executor.execute(
-            "measure_level", **{"Zone": {"value": str(_zone), "unit": None}}
+            "measure_level", **{"Zone": {"value": str(zone), "unit": None}}
         )
 
         return [float(level) for level in self.executor.return_data]
